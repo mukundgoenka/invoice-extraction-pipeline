@@ -1,0 +1,16 @@
+ACME WIDGETS INC.
+123 Industrial Way, Springfield
+
+Invoice: INV-1001
+Date: 2024-05-01
+Bill To: Globex Corp
+
+ Qty  Description            Unit      Amount
+   4  Widget Type A          25.00     100.00
+   2  Widget Type B          50.00     100.00
+  10  Mounting Bracket        5.00      50.00
+
+                         Subtotal:     250.00
+                         TOTAL DUE:  $ 250.00
+
+Status: Paid in full. Thank you!

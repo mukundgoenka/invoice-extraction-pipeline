@@ -1,0 +1,9 @@
+Riverside Catering
+
+Invoice INV-1002
+
+Catering services for company lunch .................... $480.00
+
+Amount due: $480.00
+
+Thank you for your business!

@@ -1,0 +1,8 @@
+Bluebird Print Shop
+Invoice: INV-1004     Date: 2024-05-15
+
+ 100  Flyers (color)    1.50     150.00
+   2  Banner           50.00     100.00
+
+                   TOTAL:  $ 250.00
+Payment: Net 30

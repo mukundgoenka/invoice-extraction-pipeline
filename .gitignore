@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+
+# Generated batch fixtures (reproduce with: python generate_invoices.py)
+sample_invoices/batch/
+
+# OS
+.DS_Store
+Thumbs.db

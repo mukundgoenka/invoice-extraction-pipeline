@@ -1,0 +1,4 @@
+anthropic>=0.69
+# Optional: load ANTHROPIC_API_KEY from a .env file. The pipeline also reads
+# the environment directly, so python-dotenv is not strictly required.
+python-dotenv>=1.0 ; python_version >= "3.8"

@@ -1,0 +1,9 @@
+Sunrise Hardware
+Invoice: INV-1003     Date: 2024-05-10
+
+  3  Hammer          15.00     45.00
+  5  Screwdriver      8.00     40.00
+  2  Paint Can       35.00     70.00
+
+                    TOTAL:  $ 185.00
+Status: Unpaid
